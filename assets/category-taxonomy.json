@@ -1,0 +1,41 @@
+{
+  "shop": [
+    {
+      "id": "cooking",
+      "name": "Cooking & Kitchen"
+    },
+    {
+      "id": "bedding",
+      "name": "Beds & Bedding"
+    },
+    {
+      "id": "furniture",
+      "name": "Furniture & Storage"
+    },
+    {
+      "id": "electronics",
+      "name": "Appliances & Electronics"
+    },
+    {
+      "id": "service-wear",
+      "name": "Service Wear"
+    },
+    {
+      "id": "study-work",
+      "name": "Study & Work Essentials"
+    }
+  ],
+  "housing": [
+    {
+      "id": "roommates",
+      "name": "Roommate Wanted"
+    },
+    {
+      "id": "rentals",
+      "name": "Places for Rent"
+    }
+  ],
+  "jobs": {
+    "status": "coming-soon"
+  }
+}

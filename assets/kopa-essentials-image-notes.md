@@ -1,0 +1,13 @@
+# Kopa essentials photography
+
+Final website asset: `assets/images/kopa-essentials-mosaic.png`.
+
+Created with the built-in image generation tool. This is one integrated 4 × 2 photographic sprite sheet, used for the restored mosaic hero and CSS crops in category and sample listing cards. It illustrates product categories; it is not photography of real goods or properties offered for sale or rent.
+
+Tile order: Cooking & Kitchen; Beds & Bedding; Furniture & Storage; Appliances & Electronics; Service Wear; Study & Work Essentials; Roommate Wanted; Places for Rent.
+
+The original generated PNG is retained without pixel edits. The website frames each tile with CSS.
+
+## Final generation prompt
+
+Use case: product-mockup. Asset type: ONE integrated photographic sprite sheet / mosaic background for the Kopa classified listings website serving Nigerian NYSC corps members. Create one landscape image with an EXACT regular 4-column by 2-row grid of eight equally sized SQUARE photographic cells, edge to edge with no gutters, borders, lettering, watermarks or text. This single photo mosaic will be used as a homepage collage and CSS sprite sheet. All eight cells should share soft natural studio lighting, realistic everyday used-but-clean goods, muted pale sage / cream backdrops, simple affordable Nigerian service-year essentials, centered contents with comfortable margin so objects survive center crops. Each cell is an independent tasteful photograph, not a UI. Top row left to right: (1) an affordable two-burner tabletop gas cooker, a small safe upright gas cylinder and stainless cooking pots, nothing industrial; (2) a simple wooden single bed with a mattress, pillow and neatly folded light bedding in a modest room; (3) a simple plastic chair, small wooden table and compact storage shelf, affordable clean furniture; (4) a standing electric fan, clothes pressing iron, smartphone and compact power bank arranged neatly, no brand names or logos. Bottom row left to right: (5) neatly folded olive khaki service trousers, olive boots and plain white trainers against warm cream, no insignia or labels; (6) a small study desk with notebooks, pens, books and a closed unbranded laptop; (7) an affordable tidy shared Nigerian flat interior with two simple sleeping spaces and a compact sitting area, no people; (8) a modest clean self-contained rental room interior in Nigeria with a simple window, neutral floor and compact kitchenette corner, no luxury features or pool. Professional marketplace category photography, natural material texture, consistent scale and quiet sage palette. Precisely eight cells, exact 4x2 tile geometry, no captions and no typography.
