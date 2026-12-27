@@ -1,0 +1,40 @@
+name: Kopa backend checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: kopa_ci_test_only
+          MYSQL_DATABASE: kopa_ci_test
+        ports: [3306:3306]
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -pkopa_ci_test_only"
+          --health-interval=10s --health-timeout=5s --health-retries=10
+    env:
+      APP_ENV: testing
+      DB_CONNECTION: mysql
+      DB_HOST: 127.0.0.1
+      DB_PORT: 3306
+      DB_DATABASE: kopa_ci_test
+      DB_USERNAME: root
+      DB_PASSWORD: kopa_ci_test_only
+      MAIL_MAILER: array
+      CACHE_STORE: array
+      SESSION_DRIVER: array
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_mysql, gd, mbstring, fileinfo, intl, zip
+          coverage: none
+      - run: composer install --prefer-dist --no-interaction --no-progress
+      - run: cp .env.example .env.testing && php artisan key:generate --env=testing
+      - run: php artisan test --compact
+      - run: vendor/bin/pint --test
+      - run: node scripts/check-frontend.cjs

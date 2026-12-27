@@ -1,9 +1,7 @@
 @echo off
+setlocal
 cd /d "%~dp0"
-where node >nul 2>nul
-if errorlevel 1 (
-  start "" "%~dp0index.html"
-  exit /b
-)
-start "" "http://localhost:2027"
-node serve.cjs
+if exist ".local\runtime.cmd" call ".local\runtime.cmd"
+if not defined KOPA_NODE set "KOPA_NODE=node"
+"%KOPA_NODE%" scripts\start-local.cjs
+if errorlevel 1 pause
